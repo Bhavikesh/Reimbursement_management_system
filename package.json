@@ -1,0 +1,11 @@
+{
+  "name": "reimbursement-system",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "server": "cd server && node index.js",
+    "migrate": "cd server && node db/migrate.js",
+    "client": "cd client && npm run dev",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  }
+}
