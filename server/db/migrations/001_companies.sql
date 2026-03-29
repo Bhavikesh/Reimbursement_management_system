@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS companies (
+  id SERIAL PRIMARY KEY,
+  name VARCHAR(255) NOT NULL,
+  country VARCHAR(100),
+  default_currency VARCHAR(10) NOT NULL,
+  created_at TIMESTAMP DEFAULT NOW()
+);
